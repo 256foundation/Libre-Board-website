@@ -123,6 +123,7 @@ export default defineConfig({
       { text: 'Tutorial', link: '/tutorial/what-you-need' },
       { text: 'How-to', link: '/howto/order-from-jlcpcb' },
       { text: 'Reference', link: '/reference/specifications' },
+      { text: 'Datasheet', link: '/datasheet/' },
       { text: 'Explanation', link: '/explanation/why-libre-board' },
       { text: 'Community', link: '/community' }
     ],
@@ -146,6 +147,22 @@ export default defineConfig({
           { text: 'Specifications', link: '/reference/specifications' },
           { text: 'Revisions', link: '/reference/revisions' },
           { text: 'Design Files', link: '/reference/design-files' }
+        ]
+      },
+      {
+        // The datasheet is reference material for Revision 3. Each
+        // chapter is a page. /datasheet/print is all of them on one
+        // page, and the source of the PDF (`just pdf`).
+        text: 'Datasheet',
+        items: [
+          { text: 'Overview', link: '/datasheet/' },
+          { text: '2. Features', link: '/datasheet/features' },
+          { text: '3. Power', link: '/datasheet/power' },
+          { text: '4. Interfaces', link: '/datasheet/interfaces' },
+          { text: '5. Control and Software', link: '/datasheet/software' },
+          { text: '6. Mechanical', link: '/datasheet/mechanical' },
+          { text: '7. Circuit Diagrams', link: '/datasheet/circuit-diagrams' },
+          { text: 'Appendices', link: '/datasheet/appendices' }
         ]
       },
       {

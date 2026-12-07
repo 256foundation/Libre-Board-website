@@ -5,6 +5,10 @@ branch. [Revisions](/reference/revisions) says where Revision 2 lives.
 [Where Libre Board is today](/explanation/status) is the
 validation record.
 
+This page is the summary. The [datasheet](/datasheet/) has the
+pinouts, the power rails, the mechanical drawing, and the
+schematics.
+
 ## Board
 
 | Item | Value |
@@ -56,6 +60,7 @@ on that system. A Bitcoin node, or a local Stratum pool such as
 
 ## See also
 
+- [Datasheet](/datasheet/)
 - [Revisions](/reference/revisions)
 - [Design files](/reference/design-files)
 - [Order from JLCPCB](/howto/order-from-jlcpcb)
