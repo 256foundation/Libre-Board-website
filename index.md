@@ -14,8 +14,11 @@ hero:
       backdrop removed.
   actions:
     - theme: brand
-      text: Specifications
-      link: /reference/specifications
+      text: What it is
+      link: /explanation/what-is-libre-board
+    - theme: alt
+      text: Datasheet
+      link: /datasheet/
     - theme: alt
       text: Design files
       link: /reference/design-files
@@ -40,8 +43,8 @@ features:
     details: >-
       The compute module runs a full Linux system, so the board can
       also run a Bitcoin node or a local Stratum pool.
-    link: /explanation/why-libre-board
-    linkText: The control board
+    link: /explanation/what-is-libre-board
+    linkText: What Libre Board is
   - title: Open hardware
     details: >-
       KiCad design, bill of materials, and fabrication files.
@@ -77,6 +80,14 @@ The picture above is the front render from the design files. The
 back, with the Liberty mark in silkscreen, is below.
 
 ![Back of the board, with the Liberty mark and the Libre Board wordmark in silkscreen.](/libreboard-back.webp)
+
+## Read more
+
+- [What Libre Board is](/explanation/what-is-libre-board), in plain
+  language.
+- The [datasheet](/datasheet/): every connector, pin, and rail of
+  Revision 3, with the mechanical drawing and the schematics.
+- [Questions and answers](/explanation/questions).
 
 ## Find the project
 

@@ -124,7 +124,7 @@ export default defineConfig({
       { text: 'How-to', link: '/howto/order-from-jlcpcb' },
       { text: 'Reference', link: '/reference/specifications' },
       { text: 'Datasheet', link: '/datasheet/' },
-      { text: 'Explanation', link: '/explanation/why-libre-board' },
+      { text: 'Explanation', link: '/explanation/what-is-libre-board' },
       { text: 'Community', link: '/community' }
     ],
 
@@ -168,6 +168,8 @@ export default defineConfig({
       {
         text: 'Explanation',
         items: [
+          { text: 'What Libre Board Is', link: '/explanation/what-is-libre-board' },
+          { text: 'Questions and Answers', link: '/explanation/questions' },
           { text: 'Why Libre Board', link: '/explanation/why-libre-board' },
           { text: 'Where Libre Board Is Today', link: '/explanation/status' },
           { text: 'Design Goals', link: '/explanation/design-goals' }
