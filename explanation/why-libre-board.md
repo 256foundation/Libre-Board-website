@@ -47,5 +47,6 @@ Revision 3. [Design goals](/explanation/design-goals) is the work after that.
 
 ## See also
 
+- [What Libre Board is](/explanation/what-is-libre-board)
 - [Community](/community), including who leads the work
 - [Design files](/reference/design-files)

@@ -338,3 +338,418 @@ a:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 2px;
 }
+
+/* ------------------------------------------------------------------
+ * Datasheet (/datasheet/). Pages carry pageClass "ds". The single
+ * page at /datasheet/print carries "ds ds-print" and is the source
+ * of the PDF (`just pdf`). Figures are drawn on white, so they sit
+ * on a white card in dark mode too.
+ * ------------------------------------------------------------------ */
+.ds .ds-meta p {
+  margin: 4px 0 20px;
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  letter-spacing: 0.01em;
+}
+
+.ds .ds-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 24px;
+}
+
+.ds .ds-button {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: var(--vp-button-brand-bg);
+  color: var(--vp-button-brand-text);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.ds .ds-button:hover {
+  background: var(--vp-button-brand-hover-bg);
+  color: var(--vp-button-brand-text);
+}
+
+.ds .ds-button.alt {
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-1);
+}
+
+.ds .ds-button.alt:hover {
+  background: var(--vp-c-default-3);
+  color: var(--vp-c-text-1);
+}
+
+.ds figure.ds-fig {
+  margin: 24px 0;
+}
+
+.ds figure.ds-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.ds figure.ds-fig img[src$=".webp"] {
+  padding: 12px;
+  background: #f4f6f9;
+}
+
+.ds figure.ds-fig figcaption {
+  margin-top: 8px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  font-style: italic;
+}
+
+/* Reference tables read better at full width with a tighter face. */
+.ds .vp-doc table {
+  font-size: 14px;
+}
+
+.ds .vp-doc th {
+  white-space: nowrap;
+  text-align: left;
+}
+
+.ds .vp-doc td code,
+.ds .vp-doc li code,
+.ds .vp-doc p code {
+  white-space: nowrap;
+}
+
+/* Single-page version: cover, colophon, contents. */
+.ds-print .VPDoc .content {
+  max-width: 860px !important;
+}
+
+.ds-print .ds-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin: 0 0 40px;
+  padding: 36px 40px 28px;
+  border-radius: 10px;
+  background: #1d4e89;
+  color: #ffffff;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.ds-print .ds-cover-rule {
+  height: 5px;
+  background: #ffffff;
+}
+
+.ds-print .ds-cover-board {
+  width: min(62%, 420px);
+  margin: 12px auto 0;
+  filter: drop-shadow(0 14px 24px rgba(0, 0, 0, 0.35));
+}
+
+.ds-print .ds-cover p {
+  margin: 0;
+  color: #ffffff;
+}
+
+.ds-print .ds-cover-text {
+  text-align: right;
+}
+
+.ds-print .ds-cover-title {
+  font-family: "Italianno", "Palatino Linotype", Palatino, cursive;
+  font-size: 84px;
+  line-height: 1;
+  font-synthesis: none;
+}
+
+.ds-print .ds-cover-sub {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.4;
+}
+
+.ds-print .ds-cover-rev {
+  margin-top: 10px !important;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.ds-print .ds-cover-org {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.ds-print #ds-toc {
+  padding: 0;
+  list-style: none;
+}
+
+.ds-print #ds-toc li {
+  margin: 0;
+}
+
+.ds-print #ds-toc li.ch {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.ds-print #ds-toc li.sec {
+  padding-left: 20px;
+  font-size: 14px;
+}
+
+.ds-print #ds-toc a {
+  text-decoration: none;
+}
+
+/* Chapters on the single page. The introduction is an h2 on its own
+   page, and a chapter here. */
+.ds-print .vp-doc h1,
+.ds-print .vp-doc h2#introduction {
+  margin-top: 72px;
+  padding-top: 28px;
+  border-top: 4px solid var(--vp-c-brand-1);
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.02em;
+}
+
+@page {
+  size: A4;
+  margin: 20mm 17mm 20mm 17mm;
+
+  @bottom-left {
+    content: "Libre Board Datasheet · Revision 3";
+    color: #1d4e89;
+    font: 500 8pt "Inter", system-ui, sans-serif;
+  }
+
+  @bottom-right {
+    content: counter(page);
+    color: #1d4e89;
+    font: 600 8pt "Inter", system-ui, sans-serif;
+  }
+}
+
+@page :first {
+  @bottom-left { content: none; }
+  @bottom-right { content: none; }
+}
+
+@page ds-sheet {
+  size: A4 landscape;
+  margin: 12mm 12mm 16mm 12mm;
+}
+
+@media print {
+  .ds-print .VPNav,
+  .ds-print .VPLocalNav,
+  .ds-print .VPSidebar,
+  .ds-print .VPFooter,
+  .ds-print .VPDocFooter,
+  .ds-print .VPSkipLink,
+  .ds-print .header-anchor,
+  .ds-print .ds-web-only {
+    display: none !important;
+  }
+
+  html:has(.ds-print),
+  .ds-print,
+  .ds-print .VPContent,
+  .ds-print .VPDoc,
+  .ds-print .VPDoc .container,
+  .ds-print .VPDoc .content,
+  .ds-print .VPDoc .content-container {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    width: auto !important;
+    background: #ffffff !important;
+  }
+
+  .ds-print .vp-doc {
+    color: #1b1f27;
+    font-size: 9.5pt;
+    line-height: 1.5;
+    /* Inter's optical-size axis makes Chrome's PDF output break lines
+       short of the margin at this size. Pin the axis. */
+  }
+
+  .ds-print .vp-doc p,
+  .ds-print .vp-doc li {
+    line-height: 1.5;
+  }
+
+  .ds-print .vp-doc a {
+    color: #1d4e89;
+    text-decoration: none;
+  }
+
+  .ds-print .ds-cover {
+    break-after: page;
+    /* The cover fills the page inside the margins. Anything wider
+       than the page box makes Chrome shrink every page to fit. */
+    box-sizing: border-box;
+    width: 100%;
+    height: 255mm;
+    overflow: hidden;
+    margin: 0;
+    padding: 14mm 14mm 10mm;
+    border-radius: 0;
+    justify-content: space-between;
+  }
+
+  .ds-print .ds-cover-board {
+    width: 112mm;
+    margin: 10mm auto 0;
+  }
+
+  .ds-print .ds-cover-text {
+    margin-top: auto;
+  }
+
+  .ds-print .ds-cover-title {
+    font-size: 78pt;
+  }
+
+  .ds-print .ds-colophon,
+  .ds-print #ds-toc-wrap {
+    break-after: page;
+  }
+
+  .ds-print .vp-doc h2#colophon,
+  .ds-print .vp-doc h2#toc {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    font-size: 22pt;
+    line-height: 1.2;
+  }
+
+  .ds-print #ds-toc li.sec {
+    font-size: 9pt;
+  }
+
+  .ds-print .vp-doc h1,
+  .ds-print .vp-doc h2#introduction {
+    break-before: page;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: 0;
+    font-size: 24pt;
+    line-height: 1.2;
+  }
+
+  .ds-print .vp-doc h1 + h2 {
+    border-top: 0;
+    padding-top: 0;
+    margin-top: 18pt;
+  }
+
+  .ds-print .vp-doc h2 {
+    margin: 20pt 0 8pt;
+    padding-top: 10pt;
+    font-size: 15pt;
+    line-height: 1.25;
+  }
+
+  .ds-print .vp-doc h3 {
+    margin-top: 14pt;
+    font-size: 11.5pt;
+  }
+
+  .ds-print .vp-doc h1,
+  .ds-print .vp-doc h2,
+  .ds-print .vp-doc h3 {
+    break-after: avoid;
+  }
+
+  .ds-print .vp-doc table {
+    display: table;
+    width: 100%;
+    margin: 10pt 0;
+    font-size: 8.5pt;
+    border-collapse: collapse;
+  }
+
+  .ds-print .vp-doc th,
+  .ds-print .vp-doc td {
+    padding: 4pt 7pt;
+    white-space: normal;
+    overflow-wrap: break-word;
+  }
+
+  .ds-print .vp-doc th {
+    white-space: nowrap;
+  }
+
+  .ds-print .vp-doc td code,
+  .ds-print .vp-doc li code,
+  .ds-print .vp-doc p code {
+    white-space: normal;
+    font-size: 0.92em;
+  }
+
+  .ds-print .vp-doc th {
+    background: #e9eef5 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .ds-print .vp-doc tr {
+    break-inside: avoid;
+    background: #ffffff !important;
+  }
+
+  .ds-print .vp-doc .custom-block {
+    break-inside: avoid;
+    padding: 8pt 12pt;
+    font-size: 9pt;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .ds-print figure.ds-fig {
+    break-inside: avoid;
+    margin: 12pt 0;
+  }
+
+  .ds-print figure.ds-fig img {
+    width: 100%;
+    margin: 0 auto;
+    border-radius: 0;
+  }
+
+  /* Square figures would fill the page at full width. */
+  .ds-print figure.ds-fig img[src*="connector-map"],
+  .ds-print figure.ds-fig img[src*="mechanical"] {
+    width: 150mm;
+  }
+
+  .ds-print figure.ds-fig img[src*="board-angle"] {
+    width: 135mm;
+  }
+
+  .ds-print figure.ds-sheet {
+    page: ds-sheet;
+    break-before: page;
+    margin: 0;
+  }
+
+  .ds-print figure.ds-sheet img {
+    width: auto;
+    height: 168mm;
+    max-width: 100%;
+    border: 0;
+  }
+}

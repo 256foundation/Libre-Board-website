@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 760" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="Libre Board block diagram">
+<rect width="1120" height="760" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L8 4 L0 7.2z" fill="#5c6470"/></marker><marker id="ap" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L8 4 L0 7.2z" fill="#b4541a"/></marker></defs>
+<rect x="430" y="250" width="260" height="250" rx="6" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="560.0" y="346.5" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Compute module</text>
+<text x="560.0" y="360.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">Raspberry Pi CM5</text>
+<text x="560.0" y="373.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">on two 100-pin connectors</text>
+<text x="560.0" y="386.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle"></text>
+<text x="560.0" y="399.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">BCM2712, RP1 I/O controller,</text>
+<text x="560.0" y="412.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">RAM, eMMC, Wi-Fi, Bluetooth, PMIC</text>
+<rect x="40" y="40" width="170" height="56" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="59.0" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J1, J6, J10, J17</text>
+<text x="125.0" y="73.0" font-size="10.5" fill="#5c6470" text-anchor="middle">4 × USB-C, USB 2.0</text>
+<text x="125.0" y="86.0" font-size="10.5" fill="#5c6470" text-anchor="middle">hashboard ports</text>
+<rect x="250" y="40" width="150" height="56" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="325.0" y="65.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U11 TUSB4041</text>
+<text x="325.0" y="79.5" font-size="10.5" fill="#5c6470" text-anchor="middle">4-port USB 2.0 hub</text>
+<path d="M400 68 L480 68 L480 250" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="488" y="110.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">USB 2.0</text>
+<path d="M210 68 L250 68" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<rect x="40" y="130" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="152.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J15</text>
+<text x="125.0" y="166.5" font-size="10.5" fill="#5c6470" text-anchor="middle">USB-C, USB 3.0 host</text>
+<rect x="250" y="130" width="150" height="50" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="325.0" y="152.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U21 HD3SS3220</text>
+<text x="325.0" y="166.5" font-size="10.5" fill="#5c6470" text-anchor="middle">orientation mux</text>
+<path d="M400 155 L545 155 L545 250" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="553" y="196.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">USB 3.0</text>
+<path d="M210 155 L250 155" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<rect x="40" y="214" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="230.0" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J11</text>
+<text x="125.0" y="244.0" font-size="10.5" fill="#5c6470" text-anchor="middle">USB-C, USB 2.0</text>
+<text x="125.0" y="257.0" font-size="10.5" fill="#5c6470" text-anchor="middle">flash (rpiboot) port</text>
+<path d="M210 239 L330 239 L330 290 L430 290" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="320" y="231.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">USB 2.0 OTG</text>
+<rect x="40" y="298" width="170" height="46" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="318.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">SW1, SW2</text>
+<text x="125.0" y="332.5" font-size="10.5" fill="#5c6470" text-anchor="middle">power, flash mode</text>
+<path d="M210 321 L430 321" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="320" y="314.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">PWR_BUT, nRPIBOOT</text>
+<rect x="40" y="378" width="170" height="46" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="398.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J7</text>
+<text x="125.0" y="412.5" font-size="10.5" fill="#5c6470" text-anchor="middle">microSD (CM5 Lite)</text>
+<path d="M210 401 L430 401" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="320" y="394.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">SDIO</text>
+<rect x="40" y="458" width="170" height="46" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="478.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J2, J3</text>
+<text x="125.0" y="492.5" font-size="10.5" fill="#5c6470" text-anchor="middle">configuration headers</text>
+<path d="M210 481 L430 481" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="320" y="474.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">boot, EEPROM, radio control</text>
+<rect x="40" y="538" width="170" height="46" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="125.0" y="558.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">BT1</text>
+<text x="125.0" y="572.5" font-size="10.5" fill="#5c6470" text-anchor="middle">RTC coin cell</text>
+<path d="M210 561 L460 561 L460 500" fill="none" stroke="#b4541a" stroke-width="1.8" marker-end="url(#ap)"/>
+<text x="320" y="554.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">VBAT</text>
+<rect x="910" y="40" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="62.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U3</text>
+<text x="995.0" y="76.5" font-size="10.5" fill="#5c6470" text-anchor="middle">Gigabit Ethernet RJ45</text>
+<path d="M672 250 L672 65 L910 65" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="790" y="57.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">4 pairs, 1000BASE-T</text>
+<rect x="910" y="124" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="146.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J22</text>
+<text x="995.0" y="160.5" font-size="10.5" fill="#5c6470" text-anchor="middle">HDMI Type A</text>
+<path d="M640 250 L640 149 L910 149" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="790" y="141.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">HDMI 0</text>
+<rect x="910" y="208" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="230.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J5</text>
+<text x="995.0" y="244.5" font-size="10.5" fill="#5c6470" text-anchor="middle">CAM/DISP 22-pin FPC</text>
+<path d="M690 280 L800 280 L800 233 L910 233" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="800" y="225.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">MIPI DSI / CSI-2, 4 lanes</text>
+<rect x="910" y="292" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="314.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J4</text>
+<text x="995.0" y="328.5" font-size="10.5" fill="#5c6470" text-anchor="middle">M.2 M key, NVMe</text>
+<path d="M690 317 L910 317" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="800" y="309.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">PCIe ×1</text>
+<rect x="910" y="376" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="398.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J8</text>
+<text x="995.0" y="412.5" font-size="10.5" fill="#5c6470" text-anchor="middle">40-pin HAT header</text>
+<path d="M690 401 L910 401" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="800" y="393.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">GPIO 2 to 27, ID I2C</text>
+<rect x="910" y="460" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="482.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J16</text>
+<text x="995.0" y="496.5" font-size="10.5" fill="#5c6470" text-anchor="middle">Qwiic (I2C)</text>
+<path d="M690 470 L760 470 L760 485 L910 485" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="836" y="477.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">I2C1 on GPIO 2 and 3</text>
+<rect x="910" y="544" width="170" height="50" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="995.0" y="566.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J14</text>
+<text x="995.0" y="580.5" font-size="10.5" fill="#5c6470" text-anchor="middle">CM5 fan, 5 V</text>
+<path d="M660 500 L660 569 L910 569" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="790" y="561.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">PWM, tacho</text>
+<rect x="420" y="620" width="150" height="56" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="495.0" y="639.0" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U10 EMC2305</text>
+<text x="495.0" y="653.0" font-size="10.5" fill="#5c6470" text-anchor="middle">fan controller</text>
+<text x="495.0" y="666.0" font-size="10.5" fill="#5c6470" text-anchor="middle">I2C 0x4D</text>
+<rect x="420" y="706" width="150" height="40" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="495.0" y="723.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">J51 to J54</text>
+<text x="495.0" y="737.5" font-size="10.5" fill="#5c6470" text-anchor="middle">4 × 12 V fan</text>
+<path d="M495 676 L495 706" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<rect x="610" y="620" width="150" height="56" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="685.0" y="639.0" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U17 TCA9538</text>
+<text x="685.0" y="653.0" font-size="10.5" fill="#5c6470" text-anchor="middle">I/O expander</text>
+<text x="685.0" y="666.0" font-size="10.5" fill="#5c6470" text-anchor="middle">I2C 0x70</text>
+<path d="M560 500 L560 590 L495 590 L495 620" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<path d="M560 590 L685 590 L685 620" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="550" y="583.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="end">I2C0 (ID_SD, ID_SC)</text>
+<rect x="800" y="630" width="130" height="46" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="865.0" y="650.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U9 SK6812</text>
+<text x="865.0" y="664.5" font-size="10.5" fill="#5c6470" text-anchor="middle">status LED</text>
+<rect x="800" y="706" width="130" height="40" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="865.0" y="723.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">U16 buffer</text>
+<text x="865.0" y="737.5" font-size="10.5" fill="#5c6470" text-anchor="middle">gate for GPIO10</text>
+<path d="M865 706 L865 676" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M760 660 L780 660 L780 726 L800 726" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)" stroke-dasharray="4 3"/>
+<text x="770" y="700.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="end">P0</text>
+<path d="M610 660 L590 660 L590 690 L230 690 L230 112 L285 112 L285 96" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)" stroke-dasharray="4 3"/>
+<text x="244" y="684.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">P7: hub reset</text>
+<path d="M620 500 L620 606 L1010 606 L1010 726 L930 726" fill="none" stroke="#5c6470" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="1016" y="668.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">GPIO10</text>
+<text x="1016" y="680.5" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">(SPI0 MOSI)</text>
+</svg>

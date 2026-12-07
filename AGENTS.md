@@ -112,6 +112,40 @@ copy of the branch name in a URL.
 - The Foundation publishes the design and does not sell boards.
   No donation form on this site.
 
+## The datasheet
+
+`datasheet/` is the Revision 3 datasheet. It is reference material.
+The model is the Raspberry Pi Compute Module 5 IO Board datasheet:
+introduction, features, one section per interface, mechanical
+drawing, circuit diagrams, appendices.
+
+- One chapter per page. `datasheet/print.md` includes every
+  chapter on one page and is the source of the PDF. Heading ids
+  must be unique across all chapters, because they share that
+  page. Give every numbered heading an explicit id.
+- Every figure and number comes from the hardware repository.
+  `just figures <checkout>` regenerates `public/datasheet/` from
+  the KiCad files. `just pdf` rebuilds
+  `public/libreboard-datasheet-rev3.pdf`. Run both after a board
+  change, and commit the results.
+- The datasheet describes the design as it is drawn. Voltages and
+  current limits are design values, calculated from the schematic
+  and the part datasheets. Say so. Do not print a measured figure
+  unless the bench notes in the hardware repository record it.
+- Do not state a limit the files do not support. "Has not been
+  characterised" is a correct entry.
+- Design limits of the revision belong in Appendix C. Validation
+  results still belong on `explanation/status.md`.
+- Sourcing workarounds for one order do not belong in the
+  datasheet. A part the assembler could not supply and that was
+  fitted by hand is a note for `howto/order-from-jlcpcb.md`. The
+  datasheet describes the part as part of the design.
+- In figures and tables, name a connector by what it is, with the
+  designator after it: "USB 3.0 Type-C host port (`J15`)", not
+  `J15` alone.
+- Update the document release date in `datasheet/index.md`,
+  `datasheet/print.md`, and Appendix E when the content changes.
+
 ## Deployment
 
 `.github/workflows/deploy.yml` runs on push to `main` only. It

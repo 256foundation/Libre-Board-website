@@ -23,6 +23,7 @@ The current files are on the [`__HW_BRANCH__` branch](__HW_TREE__).
 
 ## See also
 
+- [Datasheet](/datasheet/)
 - [Specifications](/reference/specifications)
 - [Revisions](/reference/revisions)
 - [Where Libre Board is today](/explanation/status)

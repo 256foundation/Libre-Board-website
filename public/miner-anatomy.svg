@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" role="img" aria-label="The parts of a Bitcoin miner and where the control board sits">
+<rect width="1120" height="520" fill="#fff"/>
+<defs><marker id="ar" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L8 4 L0 7.2z" fill="#5c6470"/></marker><marker id="ap" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0.8 L8 4 L0 7.2z" fill="#b4541a"/></marker></defs>
+<rect x="250" y="30" width="620" height="460" rx="14" fill="#fafbfc" stroke="#aab3bf" stroke-width="1.4" stroke-dasharray="6 5"/>
+<text x="270" y="56" font-size="13" font-weight="600" fill="#5c6470" text-anchor="start">One miner</text>
+<rect x="30" y="60" width="170" height="64" rx="6" fill="#fff" stroke="#aab3bf" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="115.0" y="83.0" font-size="13" font-weight="600" fill="#5c6470" text-anchor="middle">Mining pool</text>
+<text x="115.0" y="97.0" font-size="10.5" fill="#5c6470" text-anchor="middle">sends work,</text>
+<text x="115.0" y="110.0" font-size="10.5" fill="#5c6470" text-anchor="middle">counts shares</text>
+<rect x="30" y="206" width="170" height="64" rx="6" fill="#fff" stroke="#aab3bf" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="115.0" y="229.0" font-size="13" font-weight="600" fill="#5c6470" text-anchor="middle">You</text>
+<text x="115.0" y="243.0" font-size="10.5" fill="#5c6470" text-anchor="middle">web page, API,</text>
+<text x="115.0" y="256.0" font-size="10.5" fill="#5c6470" text-anchor="middle">screen, buttons</text>
+<rect x="30" y="352" width="170" height="64" rx="6" fill="#fff" stroke="#aab3bf" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="115.0" y="375.0" font-size="13" font-weight="600" fill="#5c6470" text-anchor="middle">The room</text>
+<text x="115.0" y="389.0" font-size="10.5" fill="#5c6470" text-anchor="middle">thermostat, sensors,</text>
+<text x="115.0" y="402.0" font-size="10.5" fill="#5c6470" text-anchor="middle">relays</text>
+<rect x="300" y="150" width="230" height="180" rx="6" fill="#1d4e89" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="415.0" y="211.5" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">Control board</text>
+<text x="415.0" y="225.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">the computer in the miner</text>
+<text x="415.0" y="238.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle"></text>
+<text x="415.0" y="251.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">runs the mining firmware</text>
+<text x="415.0" y="264.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">watches temperatures</text>
+<text x="415.0" y="277.5" font-size="10.5" fill="#dbe6f5" text-anchor="middle">sets fan speeds</text>
+<rect x="640" y="70" width="190" height="60" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="735.0" y="97.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Hashboards</text>
+<text x="735.0" y="111.5" font-size="10.5" fill="#5c6470" text-anchor="middle">the chips that do the hashing</text>
+<rect x="640" y="210" width="190" height="60" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="735.0" y="237.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Fans</text>
+<text x="735.0" y="251.5" font-size="10.5" fill="#5c6470" text-anchor="middle">move the heat out</text>
+<rect x="640" y="400" width="190" height="60" rx="6" fill="#f4f6f9" stroke="#aab3bf" stroke-width="1.4"/>
+<text x="735.0" y="427.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Power supply</text>
+<text x="735.0" y="441.5" font-size="10.5" fill="#5c6470" text-anchor="middle">mains to low-voltage DC</text>
+<path d="M200 92 L350 92 L350 150" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="275" y="84.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">network</text>
+<path d="M200 238 L300 238" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<path d="M200 384 L350 384 L350 330" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="275" y="376.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">I2C, GPIO</text>
+<path d="M530 190 L590 190 L590 100 L640 100" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="598" y="160.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="start">work and results</text>
+<path d="M530 240 L640 240" fill="none" stroke="#5c6470" stroke-width="1.4" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="585" y="232.0" font-size="10.5" font-weight="400" fill="#5c6470" text-anchor="middle">speed, tacho</text>
+<path d="M800 400 L800 130" fill="none" stroke="#b4541a" stroke-width="1.8" marker-end="url(#ap)"/>
+<text x="808" y="340.0" font-size="10.5" font-weight="400" fill="#b4541a" text-anchor="start">DC power</text>
+<path d="M640 430 L415 430 L415 330" fill="none" stroke="#b4541a" stroke-width="1.8" marker-end="url(#ap)"/>
+<rect x="920" y="70" width="170" height="60" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="1005.0" y="97.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Ember One</text>
+<text x="1005.0" y="111.5" font-size="10.5" fill="#5c6470" text-anchor="middle">open hashboard</text>
+<rect x="920" y="150" width="170" height="60" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="1005.0" y="177.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Libre Board</text>
+<text x="1005.0" y="191.5" font-size="10.5" fill="#5c6470" text-anchor="middle">open control board</text>
+<rect x="920" y="230" width="170" height="60" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="1005.0" y="257.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Mujina</text>
+<text x="1005.0" y="271.5" font-size="10.5" fill="#5c6470" text-anchor="middle">open mining firmware</text>
+<rect x="920" y="310" width="170" height="60" rx="6" fill="#fff" stroke="#1d4e89" stroke-width="1.4"/>
+<text x="1005.0" y="337.5" font-size="13" font-weight="600" fill="#1b1f27" text-anchor="middle">Hydrapool</text>
+<text x="1005.0" y="351.5" font-size="10.5" fill="#5c6470" text-anchor="middle">open pool software</text>
+<text x="1005" y="52" font-size="13" font-weight="600" fill="#5c6470" text-anchor="middle">The open stack</text>
+</svg>

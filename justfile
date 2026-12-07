@@ -25,6 +25,14 @@ build:
 preview: build
     npm run preview -- --host {{host}} --port {{port}}
 
+# Regenerate the datasheet figures from a hardware checkout (needs KiCad 10, cwebp, Pillow)
+figures hw="../libreboard":
+    python3 scripts/datasheet_figures.py --hw {{hw}}
+
+# Rebuild the datasheet PDF in public/ from /datasheet/print (needs Chrome)
+pdf: build
+    node scripts/make-pdf.mjs
+
 # Run all checks (before commit, push, merge, release)
 checks: build
 

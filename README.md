@@ -34,6 +34,14 @@ Pages are markdown, organized by
   `hardwareBranch` in `.vitepress/hardware.ts`. It is `rev3`
   until that branch is merged to `main` on the hardware
   repository. Change that one value and the links follow.
+- The datasheet: `datasheet/`, one chapter per page.
+  `datasheet/print.md` is all chapters on one page. Figures are in
+  `public/datasheet/`, generated from the hardware repository by
+  `just figures ../libreboard` (needs KiCad 10, `cwebp`, and
+  Pillow). `just pdf` prints the one-page version to
+  `public/libreboard-datasheet-rev3.pdf` with headless Chrome.
+  Both outputs are committed, so the site build needs neither
+  tool.
 - Theme: CSS-only overrides in `.vitepress/theme/custom.css`.
 - Images and other static assets: `public/`.
 - Brand title face: self-hosted Italianno in `public/fonts/`
